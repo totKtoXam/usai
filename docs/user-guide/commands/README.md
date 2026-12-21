@@ -7,7 +7,6 @@ Available command docs:
 
 Planned V1 commands:
 
-- `usai prompt <template-name>`
 - `usai rules sources list|add|remove|set-default`
 - `usai rules list`
 - `usai rules search <query>`

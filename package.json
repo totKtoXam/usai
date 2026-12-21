@@ -34,6 +34,14 @@
     "agents"
   ],
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/totKtoXam/usai.git"
+  },
+  "homepage": "https://github.com/totKtoXam/usai#readme",
+  "bugs": {
+    "url": "https://github.com/totKtoXam/usai/issues"
+  },
   "engines": {
     "node": ">=22.12.0"
   },
